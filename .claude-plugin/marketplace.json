@@ -1,0 +1,38 @@
+{
+  "name": "creator-skills",
+  "owner": {
+    "name": "novincode",
+    "url": "https://github.com/novincode"
+  },
+  "metadata": {
+    "description": "Agent skills for making content people actually watch: story, hooks, scripts, storyboards, voice direction, visuals, motion, color, sound, and the research behind them.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "creator",
+      "description": "The full creator team: router, writing craft, production direction, consistency, and research skills.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/creator",
+        "./skills/human-writing",
+        "./skills/story-craft",
+        "./skills/hook-craft",
+        "./skills/script-writing",
+        "./skills/comedy-writing",
+        "./skills/creative-ideation",
+        "./skills/packaging",
+        "./skills/storyboarding",
+        "./skills/visual-prompting",
+        "./skills/voice-direction",
+        "./skills/sound-design",
+        "./skills/motion-design",
+        "./skills/color-design",
+        "./skills/series-bible",
+        "./skills/content-research",
+        "./skills/prompt-engineering"
+      ]
+    }
+  ]
+}

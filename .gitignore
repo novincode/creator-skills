@@ -1,0 +1,32 @@
+# Raw research material: transcripts, downloaded media, API dumps. Never commit.
+bank/_raw/
+*.vtt
+*.srt
+*.mp4
+*.webm
+*.m4a
+*.mp3
+*.wav
+
+# Local creator profiles (users keep theirs in their own projects)
+.creator/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node (if tooling is ever added)
+node_modules/
