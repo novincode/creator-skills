@@ -49,5 +49,25 @@ Short records of choices that shape the repo. Newest at the bottom. Format: cont
 
 ## D-010 · Router + specialists, not a monolith
 **Context.** One mega-skill is easy to start and impossible to test. A swarm of micro-skills confuses selection.
-**Decision.** `creator` routes and runs the pipeline. 16 specialists each own one job.
+**Decision.** `creator` routes and runs the pipeline. Specialists each own one job (16 at v0.1, 19 at v0.2).
 **Consequence.** Each specialist can be evaluated and improved alone.
+
+## D-011 · A depth dial instead of one fixed context size
+**Context.** Visual and sound craft has far more depth than one SKILL.md can hold, and the user wants it to cost only what the task needs ("5k or 10k, or ask how deep to go").
+**Decision.** Four depths (`lean`, `auto`, `standard`, `deep`), default `auto`. References list their size and depth. Architecture §4.
+**Consequence.** The same skill serves a one-line fix and a full brand system. References must stay one topic each so `auto` can pick precisely.
+
+## D-012 · Batch looking, capped crit passes
+**Context.** Agents that can render tend to screenshot after every change, burning context and time. GPT's BrainKit got one thing right: never claim a result you didn't inspect.
+**Decision.** Inspect, but in batches: one contact sheet of key frames per pass, one crit and one fix pass by default.
+**Consequence.** Reviews are honest and cheap. Hosts that render frames in one call (contact sheets, frame grids) are preferred.
+
+## D-013 · Taste = craft floor + school + dials
+**Context.** "Make it good" means different things to a Swiss-poster designer and a Gen-Z TikTok editor, and both are right in their school.
+**Decision.** Separate the non-negotiable craft floor from schools (accepted aesthetic families) and dials (continuous settings). Architecture §8.5.
+**Consequence.** The pack can produce many accepted tastes without averaging them into beige. User verdicts move dials or schools instead of piling up vague notes.
+
+## D-014 · `art-direction`, `typography` and `illustration` become skills
+**Context.** The old `motion-design`, `color-design` and `sound-design` skills were short alpha sketches. Deciding *what to show* (concept → elements → style), choosing type, and drawing were not owned by anyone.
+**Decision.** Add `art-direction` (the look: concept, school, composition, texture, compositing, crit), `typography` (type choice, layout, captions) and `illustration` (drawing and character design that doesn't read as AI). Rebuild motion, color and sound with references and tools.
+**Consequence.** 20 skills. Production order gains a Look step (architecture §2) before the craft specialists.

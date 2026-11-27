@@ -3,7 +3,7 @@ name: creator
 description: Runs a content project end to end like a showrunner, from idea to package, story, hook, script, storyboard and production prompts, routing each step to the right specialist skill and remembering the creator's taste. Use when the user wants to make a video, Short, Reel, TikTok, YouTube video, animation, ad or any piece of content, says "make me content about X", wants to set up their creator profile or voice, or reacts to output with likes and dislikes worth remembering.
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.2.0"
   status: alpha
   category: router
   pack: creator-skills
@@ -37,9 +37,13 @@ You're the showrunner. You don't do every job yourself; you make sure every job 
 | Shot list, storyboard, visual plan | `storyboarding` |
 | Image or video generation prompts | `visual-prompting` |
 | Voiceover with ElevenLabs or another TTS, voice casting | `voice-direction` |
-| Music, SFX, mix | `sound-design` |
-| Animation timing, kinetic type, transitions | `motion-design` |
+| "What should it look like", style options, "make it look pro / less AI" | `art-direction` |
+| Music, SFX, mix, AI sound prompts | `sound-design` |
+| Animation timing, kinetic type, transitions, impacts | `motion-design` |
 | Palette, grade, thumbnail colors | `color-design` |
+| Fonts, captions, title cards, lower thirds | `typography` |
+| Characters, mascots, drawings, character sheets | `illustration` |
+| Descriptions, chapters, SEO | `packaging` |
 | Channel consistency, series format, style guide | `series-bible` |
 | Study a video, creator or niche | `content-research` |
 | A prompt for another AI or agent | `prompt-engineering` |
@@ -57,7 +61,8 @@ If a specialist skill isn't installed, do the job yourself using its name as the
 | 4 | Hook | `hook-craft` | Hook set | Opens a loop the video closes; matches package |
 | 5 | Script | `script-writing` | Script (production format) | Fits runtime; voice pass; read-aloud |
 | 6 | Storyboard | `storyboarding` | Shot table | Every shot has an intent |
-| 7 | Production | `voice-direction`, `visual-prompting`, `sound-design`, `motion-design`, `color-design` | VO pack, prompt pack, specs | Matches the bible; model docs fresh |
+| 6.5 | Look | `art-direction` | Look sheet | Concept + school + dials; the obvious version beaten |
+| 7 | Production | `motion-design`, `color-design`, `typography`, `illustration`, `sound-design`, `voice-direction`, `visual-prompting` | Specs, VO pack, prompt pack, build | Matches the look sheet; one contact-sheet crit passed |
 | 8 | Consistency | `series-bible` | Bible check | No unapproved drift |
 
 Pause for the user's pick at steps 2, 4 and 5 unless they said to run straight through. Those are the taste decisions.
@@ -86,6 +91,10 @@ When the user reacts ("love this", "too cringe", "never say that", "more like ve
 Each entry: date, LIKED/HATED/RULE, what, the user's words, and the rule you're taking from it. Ask before writing if the rule isn't obvious. Re-read `taste.md` at the start of every task; it's the closest thing to training this pack has.
 
 If the user has no `.creator/` folder and wants one, run onboarding: [references/onboarding.md](references/onboarding.md). Templates: [assets/profile-template.md](assets/profile-template.md), [assets/taste-template.md](assets/taste-template.md).
+
+## Depth (context budget)
+
+Production skills run at a depth: `lean` (SKILL.md only), `auto` (default: only the references the task touches), `standard` (core references for a full piece), `deep` (everything, with rationale). Use the user's word ("quick", "go deep") or `depth:` in the profile. Review rendered work in batches: one contact sheet, one crit, one fix pass.
 
 ## Quality bar (before showing anything)
 

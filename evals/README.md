@@ -34,5 +34,11 @@ Baseline failure we expect: <what the no-skill model usually does>
 | [story-craft.md](story-craft.md) | `story-craft` |
 | [script-writing.md](script-writing.md) | `script-writing` |
 | [voice-direction.md](voice-direction.md) | `voice-direction` |
+| [art-direction.md](art-direction.md) | `art-direction` |
+| [motion-design.md](motion-design.md) | `motion-design` |
+| [color-design.md](color-design.md) | `color-design` |
+| [typography.md](typography.md) | `typography` |
+| [illustration.md](illustration.md) | `illustration` |
+| [sound-design.md](sound-design.md) | `sound-design` |
 
 Other skills need cases before they can leave `alpha`.

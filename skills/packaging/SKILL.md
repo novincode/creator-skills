@@ -1,9 +1,9 @@
 ---
 name: packaging
-description: Designs the title, thumbnail, first frame and core promise that decide whether anyone clicks, and validates the idea before production. Use when the user needs a YouTube title, thumbnail concept, thumbnail text, video concept check, click-through rate help, a caption or first frame for Shorts, A/B title or thumbnail variants, or asks whether an idea will get views.
+description: Designs the title, thumbnail, first frame and core promise that decide whether anyone clicks, validates the idea before production, and writes descriptions, chapters and tags that rank without sounding like AI. Use when the user needs a YouTube title, thumbnail concept, thumbnail text, video concept check, click-through rate help, a description or SEO metadata, a caption or first frame for Shorts, A/B title or thumbnail variants, or asks whether an idea will get views.
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.2.0"
   status: alpha
   category: writing
   pack: creator-skills
@@ -72,6 +72,12 @@ Recommended A/B: <pair> vs <pair>, because <they test different angles>
 - Text adds something the image can't say, in large type, 0–4 words.
 - Visual curiosity: something that doesn't make sense yet (an object where it shouldn't be, a before/after, a number).
 - Consistent style across a channel helps recognition. Lock it in the `series-bible`.
+
+## References
+
+| File | Read when |
+|---|---|
+| [references/metadata.md](references/metadata.md) | Titles, descriptions, chapters, tags, hashtags and Shorts captions that rank and don't read as AI |
 
 ## Voice floor
 

@@ -53,6 +53,21 @@ off_limits: []           # topics, claims, brands, people
 fact_standard: "every factual claim sourced"   # or "opinion piece, clearly labeled"
 ```
 
+## Look and depth
+
+```yaml
+depth: auto              # lean | auto | standard | deep  (how much craft knowledge skills load)
+school: ""               # a default style school, e.g. "editorial explainer" (see art-direction)
+dials:                   # 1-10, defaults for art-direction
+  density: 5
+  finish: 7
+  energy: 6
+  temperature: 6
+  realism: 3
+  humor: 4
+  era: ""                # e.g. "1970s print", or blank for timeless
+```
+
 ## Production defaults
 
 ```yaml

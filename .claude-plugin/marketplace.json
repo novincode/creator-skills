@@ -5,8 +5,8 @@
     "url": "https://github.com/novincode"
   },
   "metadata": {
-    "description": "Agent skills for making content people actually watch: story, hooks, scripts, storyboards, voice direction, visuals, motion, color, sound, and the research behind them.",
-    "version": "0.1.0"
+    "description": "Agent skills for making content people actually watch: story, hooks, scripts, storyboards, voice, art direction, motion, color, type, illustration, sound, and the research behind them.",
+    "version": "0.2.0"
   },
   "plugins": [
     {
@@ -24,11 +24,14 @@
         "./skills/creative-ideation",
         "./skills/packaging",
         "./skills/storyboarding",
+        "./skills/art-direction",
         "./skills/visual-prompting",
         "./skills/voice-direction",
         "./skills/sound-design",
         "./skills/motion-design",
         "./skills/color-design",
+        "./skills/typography",
+        "./skills/illustration",
         "./skills/series-bible",
         "./skills/content-research",
         "./skills/prompt-engineering"

@@ -2,12 +2,12 @@
 
 # Creator Skills
 
-**A creative team for your AI: storyteller, hook writer, scriptwriter, storyboard artist, voice director and researcher.**
+**A creative team for your AI: storyteller, hook writer, scriptwriter, art director, motion designer, colorist, typographer, illustrator, sound designer and researcher.**
 **Built to make content that sounds like a person wrote it.**
 
 [![Agent Skills](https://img.shields.io/badge/format-Agent%20Skills-black)](https://agentskills.io)
-[![Skills](https://img.shields.io/badge/skills-17-blue)](#the-team)
-[![Version](https://img.shields.io/badge/version-0.1.0-orange)](CHANGELOG.md)
+[![Skills](https://img.shields.io/badge/skills-20-blue)](#the-team)
+[![Version](https://img.shields.io/badge/version-0.2.0-orange)](CHANGELOG.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-codeideal-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/codeideal)
 
@@ -24,7 +24,11 @@ This pack fixes that. It gives Claude, Codex, Cursor, Gemini or any agent that r
 - **Scripts** written for the ear, timed to the second
 - **Storyboards** where every shot has a reason to exist
 - **Voice direction** for ElevenLabs and other TTS, including Eleven v4 audio tags
-- **Visual, motion, color and sound direction** with prompts for current generation models
+- **Art direction** that picks a concept and a named style school, beats the obvious idea, and speaks the pro vocabulary for you
+- **Motion** like a senior motion designer: spacing, asymmetric easing, springs, impacts, transitions, kinetic type, with a frame calculator
+- **Color** like a color theorist: value first, a chroma budget, OKLCH, with a palette checker for contrast and value
+- **Type, illustration and sound** that don't look or sound like a template: open-license font picks, characters with acting eyes, SFX spotted to the story, and AI SFX and music prompts
+- **A depth dial** so each task loads only the knowledge it needs (`lean`, `auto`, `standard`, `deep`)
 - **Consistency** across episodes through a series bible
 - **Research** that breaks down why viral videos work, with evidence graded honestly
 
@@ -42,20 +46,23 @@ And it learns **your** taste. Your voice, swearing level, energy and hates live 
 | [`script-writing`](skills/script-writing) | Spoken scripts in a production format every other skill can read | beta |
 | [`comedy-writing`](skills/comedy-writing) | Jokes built from mechanics (misdirection, specificity, timing), not puns | alpha |
 | [`creative-ideation`](skills/creative-ideation) | Gets past the first obvious ideas everyone has | alpha |
-| [`packaging`](skills/packaging) | Titles, thumbnails, first frames, the promise | alpha |
+| [`packaging`](skills/packaging) | Titles, thumbnails, first frames, the promise, descriptions and SEO | alpha |
 | **Production** | | |
 | [`storyboarding`](skills/storyboarding) | Shot lists with intent. Bans stock-footage clichés | alpha |
 | [`voice-direction`](skills/voice-direction) | Casting, TTS markup, ElevenLabs v4 tags, blind auditions | beta |
 | [`visual-prompting`](skills/visual-prompting) | Image and video prompts, consistency, an iteration loop that doesn't get stuck | alpha |
-| [`motion-design`](skills/motion-design) | Timing, easing, kinetic type, motion specs | alpha |
-| [`color-design`](skills/color-design) | Palettes with roles, color scripts, contrast | alpha |
-| [`sound-design`](skills/sound-design) | Music cues, SFX, silence, loudness, AI music and SFX prompts | alpha |
+| [`art-direction`](skills/art-direction) | **Creative director.** Concept, style school, taste dials, look sheet, composition, finish, one-pass crit | beta |
+| [`motion-design`](skills/motion-design) | Spacing, easing, springs, 12 principles, transitions, impacts, kinetic type. Ships `motion_calc.py` | beta |
+| [`color-design`](skills/color-design) | Value, chroma budget, OKLCH palettes, color scripts, grading. Ships `palette_check.py` | beta |
+| [`typography`](skills/typography) | Fonts by voice (open-license), scales, captions, safe zones | beta |
+| [`illustration`](skills/illustration) | Gesture, construction, eyes that act, rig-ready characters, not-AI review | beta |
+| [`sound-design`](skills/sound-design) | Spotting, layered SFX, cliché swaps, mix, AI SFX and music prompts | beta |
 | **Consistency, research, meta** | | |
 | [`series-bible`](skills/series-bible) | One source of truth for a series: format, look, sound, voice IDs | alpha |
 | [`content-research`](skills/content-research) | Video teardowns, outlier scores, creator studies, patterns | alpha |
 | [`prompt-engineering`](skills/prompt-engineering) | Prompts for other AIs, with the failure modes that wreck them | alpha |
 
-**Status** means: `alpha` works but knowledge is thin or untested, `beta` has graded references and eval cases, `stable` has beaten a no-skill baseline in blind tests. Nothing is stable yet. That's the honest state of v0.1.
+**Status** means: `alpha` works but knowledge is thin or untested, `beta` has graded references and eval cases, `stable` has beaten a no-skill baseline in blind tests. Nothing is stable yet. That's the honest state of v0.2.
 
 ## Install
 
@@ -87,7 +94,22 @@ Storyboard this script for 9:16.
 Mark this up for ElevenLabs v4 and give me three casting options.
 Break down why this video got 10x the channel's normal views: <url>
 Set up my creator profile.
+Give me three style directions for a 30-second explainer about compound interest.
+Make this animation feel less floaty and less AI.
+Spot the SFX for this cut. No whoosh on every transition.
+Check this palette: #1B1A17 bg, #FF5A1F accent, #F2EEE7 text.
+Design the mascot for my channel, with a turnaround and expression sheet.
+Go deep on color for this one.
 ```
+
+### Tools that ship with the skills
+
+```bash
+python3 skills/color-design/scripts/palette_check.py "#1B1A17:bg" "#FF5A1F:accent" "#F2EEE7:text"
+python3 skills/motion-design/scripts/motion_calc.py spring --stiffness 170 --damping 20 --fps 30
+python3 skills/motion-design/scripts/motion_calc.py bezier 0.16,1,0.3,1 --frames 12
+```
+The palette checker reports OKLCH, WCAG and APCA contrast, value groups, value collisions and the chroma budget. The motion calculator turns curves, springs, staggers and camera shake into per-frame numbers any tool can use.
 
 ### Teach it your taste
 
@@ -115,7 +137,7 @@ Flags machine-writing tells: inflated words, "it's not X, it's Y", fake-suspense
 ## How it's built
 
 ```
-skills/        shipped: 17 skills, each self-contained (SKILL.md + references + scripts + assets)
+skills/        shipped: 20 skills, each self-contained (SKILL.md + references + scripts + assets)
 .creator/      yours: profile, taste, bible (lives in your project, never in this repo)
 bank/          evidence: teardowns of real videos, creator studies, patterns   (dev only)
 calibration/   taste rounds                                                     (dev only)

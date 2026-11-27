@@ -53,7 +53,8 @@ Every skill does one job a human specialist does. They chain through named artif
 | 4 | Hook | `hook-craft` | Beat sheet + Package | **Hook set** | Opens a loop the video closes; matches the package |
 | 5 | Script | `script-writing` + `human-writing` | Beat sheet + Hook | **Script** (production format) | Fits runtime; `slop_check` clean; read-aloud pass |
 | 6 | Storyboard | `storyboarding` | Script | **Storyboard table** | Every shot has an intent; no filler B-roll |
-| 7 | Production | `voice-direction`, `visual-prompting`, `motion-design`, `color-design`, `sound-design` | Script + Storyboard + Bible | **VO pack, prompt pack, motion/color/sound specs** | Matches the bible; model docs fresh |
+| 6.5 | Look | `art-direction` | Script + Storyboard + Bible | **Look sheet** (concept, school, dials, palette roles, type, motion language, texture, sound palette) | Every element traces to the story; the obvious version named and beaten |
+| 7 | Production | `motion-design`, `color-design`, `typography`, `illustration`, `sound-design`, `voice-direction`, `visual-prompting` | Look sheet + Script + Storyboard | **Motion spec, palette, type spec, character sheet, cue sheet, VO pack, prompt pack** | Matches the look sheet; one contact-sheet crit passed; model docs fresh |
 | 8 | Consistency | `series-bible` | Everything | **Bible diff** | No unapproved drift |
 
 Support skills sit outside the line: `comedy-writing` (jokes anywhere), `prompt-engineering` (prompts for any AI), `content-research` (teardowns that feed the bank).
@@ -62,7 +63,7 @@ The router (`creator`) does not force the whole line. "Write me a hook" goes str
 
 The artifact shapes are defined where they are produced (for example, the Script format lives in `script-writing/references/production-format.md`). A consumer skill carries a short summary of the shape it expects, so it still works when installed alone.
 
-## 3. Why 17 skills, not 1 and not 100
+## 3. Why job-shaped skills, not 1 and not 100
 
 - **One giant skill** loads everything, triggers on everything, and can't be tested in pieces.
 - **A hundred tiny skills** crowd the startup context (every description costs ~100 tokens, every session) and the model starts picking the wrong one.
@@ -86,6 +87,29 @@ Otherwise it's a reference file inside an existing skill.
 | Bank | never loaded whole; grep / search by tag | `content-research` procedure |
 
 SKILL.md holds the *procedure* and the *floor* (rules that must apply even if no reference is read). References hold depth that's only needed sometimes.
+
+### Depth dial (D-011)
+
+Every production skill runs at one of four depths. The user can set it per request ("go deep on color") or in `.creator/profile.md` (`depth:`). Default is `auto`.
+
+| Depth | Loads | Rough cost | Use for |
+|---|---|---|---|
+| `lean` | SKILL.md only | 2–4k tokens per skill | Quick fixes, one element, tight budgets |
+| `auto` (default) | SKILL.md + only the references the task touches (usually 0–2) | 4–8k | Almost everything |
+| `standard` | SKILL.md + the core references listed for a full piece | 8–12k | A full video or a brand system |
+| `deep` | Everything relevant, plus a written rationale per decision | 12–25k | Hero pieces, style guides, teaching |
+
+Each SKILL.md's references table states the approximate size of each file and which depth loads it. A skill never loads a reference "just in case".
+
+### Look budget (D-012)
+
+Checking work costs tokens too. Visual and audio review follows one rule: **batch, then judge once.**
+
+- Render or capture the key frames of a piece *together* (a contact sheet: 6–12 frames at the moments that matter, one call) and critique them in one pass.
+- Default: one crit pass and one fix pass. A third pass only if the user asks or a floor rule still fails.
+- Never screenshot after every small change. Change in batches, look in batches.
+- When the host can't render, say so and list what a render must verify. Don't pretend you saw it.
+
 
 ## 5. Cross-skill links
 
@@ -136,6 +160,16 @@ When two sources disagree, the higher one wins:
 6. Skill defaults
 
 Taste beats profile because it's what the user actually reacted to, not what they think they like.
+
+## 8.5 The taste model (D-013)
+
+"Good" is not one look. It's a coherent choice, executed with craft. Taste is split into three parts so it can be named, varied and learned:
+
+1. **Craft floor.** Not taste. Applies to every school: value structure, readable type, purposeful motion, clean sync, no unmotivated effects. Lives in each skill's floor.
+2. **School.** A coherent family of choices that a community of working designers accepts as good (Swiss editorial, cinematic documentary, handmade/collage, playful cartoon, maximalist pop, luxury minimal and so on). Lives in `art-direction` references. A piece picks one school, or a declared blend of two.
+3. **Dials.** Continuous settings inside a school: density, finish, energy, temperature, realism, humor, era. Set per project in the look sheet and remembered in `.creator/taste.md`.
+
+A verdict from the user ("too clean", "this feels cheap") becomes a dial change or a school change, written down with the reason.
 
 ## 9. Versioning
 

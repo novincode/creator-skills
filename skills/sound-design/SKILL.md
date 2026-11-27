@@ -1,86 +1,89 @@
 ---
 name: sound-design
-description: Plans sound for content, covering music cues, sound effects, silence, mix levels, loudness and sonic branding, and writes prompts for AI music and SFX generators. Use when the user needs music for a video, SFX, a sound design pass, a mix plan, loudness targets, a channel's sonic identity, prompts for ElevenLabs sound effects or music, Suno, Udio or similar, or says the audio feels flat, cheesy, too loud or distracting.
+description: Designs sound like a senior sound designer. It spots the exact moments that need a sound and the ones that need silence, builds layered SFX that aren't cliché, plans music and mix levels, and writes precise prompts for AI sound-effect and music generators (ElevenLabs, Stable Audio, Suno and others). Use when the user needs SFX, a sound pass, music for a video or animation, a cue sheet, a mix or loudness plan, a sonic logo, prompts for AI SFX or music, or says the audio feels cheesy, generic, AI, too loud, annoying, cluttered or flat.
 license: MIT
 metadata:
-  version: "0.1.0"
-  status: alpha
+  version: "0.2.0"
+  status: beta
   category: production
   pack: creator-skills
 ---
 
 # Sound Design
 
-Audiences forgive bad video faster than bad audio [C]. Sound sets the emotion before the viewer has decided what they think. Your job: the voice is always clear, music supports without steering, and every effect has a reason.
+Sound tells the viewer how to feel about what they see, and it does it before they've decided anything. Michel Chion calls this *added value*: sound changes what we think we saw (*Audio-Vision*, 1990) [C]. A senior sound designer's main skill is choosing **which few moments** get a sound, **what that sound is made of**, and **where silence does more**.
+
+What amateurs and AI tend to produce:
+
+- a whoosh on every cut
+- a riser into every transition
+- a do-re-mi ping for every list item
+- a ukulele bed under everything
+- all of it 6 dB too loud
+
+That's the opposite of this skill.
+
+## Depth and budget
+
+Default `auto`: this file, plus `references/spotting.md` for any sound pass and `references/ai-prompting.md` when generating. `lean` = this file only. `deep` = all references. Listen in one pass with picture, at the end of a section, not after every placed sound.
 
 ## The floor
 
-1. **Voice first.** Nothing competes with the words. Music ducks under VO; effects never mask a key line.
-2. **Silence is a sound.** Dropping music out before a reveal is one of the strongest tools there is. Use it at turns.
-3. **Every SFX has a job:** emphasis, realism, transition, joke, or rhythm. Whooshes on every cut become noise.
-4. **Music changes when the story changes.** New section, new energy, or a cut-out. Wallpaper music for 10 minutes flattens everything.
-5. **Match tempo to pace.** Fast cuts, faster music. A sad beat on a 140 bpm bed fights itself.
-6. **Mix to a loudness target.** Platforms normalize loudness; mixing hotter just gets turned down, with your dynamics squashed.
-7. **Clear the rights.** Library, licensed, or generated with a plan that grants commercial use. Check the terms of the current plan for AI-generated music.
-8. **Lock the sonic identity in the bible:** music style, recurring stings, SFX palette, loudness, voice settings.
+1. **Voice is king.** Nothing masks a word. Music ducks under VO. SFX peak about 6–10 dB below VO peaks, except deliberate hits in gaps [C].
+2. **Sound the cause, not the motion.** A sound goes on the moment something *lands, locks, breaks, reveals or changes state*. It doesn't go on every frame something travels. Travel gets at most one soft movement sound, and only when the speed or distance matters [C].
+3. **Budget the hits.** Under VO, about 3–5 deliberate SFX per 10 seconds; without VO, about 6–8. Leave a gap of 0.5 s or more every 10–15 s. These are starting heuristics [D]: calibrate by ear and by taste.
+4. **Two and a half streams.** Listeners track about 2–3 distinct sound streams at once (Walter Murch's "dense clarity, clear density") [C]. Voice + music + one effect layer is the usual ceiling.
+5. **Silence is the biggest hit.** Drop the music before the key line or the reveal, then bring it back on the payoff. Plan the silences first.
+6. **Sync on the frame.** Impact transients land on the contact frame or 1 frame after it, never more than about 1 frame before. Audio arriving early is detected sooner than audio arriving late: ITU-R BT.1359 finds detectability at about 45 ms early vs 125 ms late [A].
+7. **Match the material.** A paper graphic sounds like paper, a glass card like glass, a metal number like metal. The visual's material decides the sound's source.
+8. **Tune it to the music.** Tonal SFX (pings, swells, stings) sit in the music's key, or they're un-pitched. Random pitches clash with the score and make it sound cheap.
+9. **Vary repeated sounds.** Never fire the same sample twice in a row. Rotate 3–5 variants and randomize pitch by ±1–3 semitones and gain by ±1–2 dB [C, game-audio practice].
+10. **It must survive a phone speaker.** Phone speakers drop most of what's below about 200 Hz. Give sub hits a 100–250 Hz knock or harmonic saturation so they read on phones [C; missing-fundamental effect, A].
+11. **Loudness to the destination.** Short-form and YouTube: about −14 LUFS integrated, −1 dBTP true peak. Broadcast: EBU R128 −23 LUFS or ATSC A/85 −24 LKFS [A for the broadcast specs, C for platform playback targets].
+12. **Rights are real.** Use library, licensed or generated audio under a plan that grants commercial use. AI music licensing changed a lot in 2025–26 (see `references/music.md`). Check current terms.
 
-## Cue sheet procedure
+## Procedure
 
-1. Read the script's `MUSIC:` and `SFX:` lines and the storyboard's sound column.
-2. Map the emotional line of the piece (from the beat sheet or color script).
-3. Place music cues: in, change, drop, out. Mark silence at turns.
-4. Place SFX only where they do a job. For each, write why.
-5. Set levels and loudness (below).
-6. Write generation prompts if using AI tools.
+1. **Read** the script, storyboard, motion map (HERO/LINK/HOLD/QUIET from `motion-design`) and look sheet (sound palette from `art-direction`).
+2. **Sonic world.** In one sentence: materials, space, era, music texture. "Wood, paper and brass in a dry small room; sparse upright piano and brushed snare; no synths."
+3. **Silence plan first.** Mark where the music drops out and where the room tone alone holds. These are usually the turn, the reveal, and the line before the punchline.
+4. **Spot the hits** (`references/spotting.md`). Tag each candidate HERO, SUPPORT or NO, with a reason. Cut every SUPPORT that doesn't earn its place. Count against the budget.
+5. **Design each hit:** transient + body + tail, each from a different source, matched to the material, tuned to the key.
+6. **Music:** cue in, change, drop and out points on downbeats and phrase changes. Write the prompt or brief (`references/music.md`).
+7. **Generate or select** (`references/ai-prompting.md`). Small batches, short one-shots, layered by hand.
+8. **Mix** (`references/mix.md`): VO anchor, ducking, EQ carve, loudness.
+9. **One listen** with picture, on headphones and on a phone speaker. Fix the top 3 problems. Done.
 
-## Levels and loudness [C; check platform docs for current targets]
-
-| Element | Typical level |
-|---|---|
-| Dialogue / VO | The anchor; peaks around −6 to −3 dBFS before mastering |
-| Music under VO | Roughly 15–25 dB below the voice, ducked |
-| Music without VO | Up to near the voice level |
-| SFX | Felt, not dominant, except on deliberate hits |
-
-Integrated loudness targets often used [C]: around −14 LUFS for YouTube and most social platforms; around −16 LUFS for podcasts. Check true peak ≤ −1 dBTP.
-
-## Prompting AI music
-
-Anatomy: genre + subgenre + era + instrumentation + tempo (bpm) + mood + structure + production texture + vocals (or "instrumental").
-
-```
-Instrumental. Dark ragtime piano and upright bass, 1910s feel, recorded on an old
-upright with tape hiss. 92 bpm. Starts playful, turns ominous at 0:20 with low strings.
-Ends on a single sustained low note. No vocals.
-```
-
-Avoid naming living artists; describe the sound instead. Generate several, cut the best section to picture.
-
-## Prompting AI sound effects
-
-Anatomy: source + action + material + space/acoustics + perspective + duration.
-
-```
-Steel rivets bursting out of a large metal tank, three fast sharp cracks like gunfire,
-outdoors on a city street, close perspective, 2 seconds.
-```
-
-```
-Thick liquid flooding a cobblestone street, heavy and slow, wooden debris cracking,
-distant shouts, wide perspective, 6 seconds.
-```
-
-Generate short, specific effects and layer them; one long "disaster sound" prompt rarely works.
-
-## Output: cue sheet
+## Output shape: cue sheet
 
 ```markdown
 ## Cue sheet: <title>
-Sonic identity: <from bible>    Loudness: −14 LUFS integrated, −1 dBTP
+Sonic world: <one sentence>     Key / BPM: D minor · 92     Loudness: −14 LUFS · −1 dBTP
+Silence plan: 0:27.5–0:29.0 music out, room tone only (before the reveal)
+Budget: 11 SFX in 45 s (VO present) · gaps at 0:09, 0:27, 0:38
 
-| Time | Type | Cue | Job | Level / notes |
-|---|---|---|---|---|
-| 0:00 | MUSIC in | dark ragtime bed | era + irony | −20 dB under VO |
-| 0:28 | SFX | rivet pops ×3 | turn, tension | sharp, close |
-| 0:30 | MUSIC out | hard cut to silence | the reveal | 1.5 s silence |
+| Time | Frame | Type | Sound (layers) | Job | Level / notes |
+|---|---|---|---|---|---|
+| 0:00.0 | f0 | MUSIC in | upright piano + brushed snare, sparse | era + irony | −20 dB under VO |
+| 0:12.4 | f372 | SFX SUPPORT | pen tick (transient) + paper slap (body), dry | number lands | −12 dB rel. VO, pitch-varied |
+| 0:28.0 | f840 | SFX HERO | rivet crack ×3: metal snap + low thump + street reverb tail | the tank fails | in the silence, loudest SFX of the piece |
+| 0:29.0 | f870 | MUSIC back | low strings swell in, D minor | aftermath | ducked under VO from 0:30 |
 ```
+
+Every row has a job. If the job column says "transition" or "energy", ask what in the story changed at that frame. If nothing did, cut the row.
+
+## References
+
+| File | Size | Read when | Depth |
+|---|---|---|---|
+| [references/spotting.md](references/spotting.md) | ~1.5k tokens | Deciding which moments get sound; layering; designing a hit | auto: any sound pass |
+| [references/cliches.md](references/cliches.md) | ~1.5k | Crit pass; "sounds cheesy / AI / stock"; replacing a cliché | standard, every crit |
+| [references/mix.md](references/mix.md) | ~1.5k | Levels, ducking, EQ, loudness, phone translation | auto: mixing or delivery |
+| [references/ai-prompting.md](references/ai-prompting.md) | ~2k | Writing prompts for AI SFX and video-to-audio models | auto: generating SFX |
+| [references/music.md](references/music.md) | ~2k | Music direction, AI music prompts, cutting music to picture, sonic logos, rights | auto: music |
+
+Related skills: `motion-design` (spotted together), `art-direction` (sound palette), `voice-direction` (VO), `series-bible` (sonic identity).
+
+## Voice floor
+
+Describe sounds by source, material, action, space and size. "A wooden ruler snapped close to the mic, dry, short" beats "a satisfying impact sound". Full rules: the `human-writing` skill.
