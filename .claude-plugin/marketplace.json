@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Agent skills for making content people actually watch: story, hooks, scripts, storyboards, voice, art direction, motion, color, type, illustration, sound, and the research behind them.",
-    "version": "0.2.0"
+    "version": "0.3.0"
   },
   "plugins": [
     {

@@ -8,10 +8,13 @@ Picking a voice by listening to library previews is how everyone ends up with th
 2. **Shortlist 3 voices** that fit the casting brief. Include at least one you wouldn't have picked (a different age, texture or accent).
 3. **Two settings each:** the model's expressive setting and its consistent setting (see the model card).
 4. **Same markup for every take.** Only the voice and setting change.
-5. **Label blind:** A1, A2, B1, B2, C1, C2. Don't tell the user which is which until after ranking.
-6. **User ranks** top 2 and says one line on why. Listen for: believable? matches the casting brief? fatiguing over 60 seconds?
-7. **Winner gets a long test:** a full 60-second chunk. Some voices drift or tire over length.
-8. **Log it** (below) and lock the winner in the bible.
+5. **Level-match every take** to the same integrated loudness (for example −16 LUFS, with `ffmpeg -af loudnorm=I=-16:TP=-1.5`) before anyone listens. In one test production, nine raw auditions ranged from about −17 to −36 LUFS; unmatched, the loudest take wins by volume, not by performance [C].
+6. **Label blind:** A1, A2, B1, B2, C1, C2. Don't tell the user which is which until after ranking.
+7. **User ranks** top 2 and says one line on why. Listen for: believable? matches the casting brief? fatiguing over 60 seconds?
+8. **Winner gets a long test:** a full 60-second chunk. Some voices drift or tire over length.
+9. **Log it** (below) and lock the winner in the bible.
+
+**If the agent can't hear.** It still runs steps 1–5 and measures each take (loudness, true peak, pause lengths). Then it says it did not listen, and the human ranks. An agent's guess at "warmest take" from a file name or a prompt is not an audition.
 
 ## Expression experiments
 

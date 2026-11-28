@@ -26,6 +26,7 @@ Use this in the crit pass. Find the tell, apply the fix, move on. All [C] (pract
 | 20 | Transitions inside a thought | Interrupts the idea | Transitions only at structure changes |
 | 21 | Shake, flash and chromatic split on every hit | Numbs the viewer; seizure risk | One big hit per scene; ≤ 3 flashes per second [A, WCAG 2.3.1] |
 | 22 | Loops that pop at the seam | Visible restart | Match the first and last frames; use cyclic noise |
+| 23 | A glow, flame or blur with a straight cut edge during a zoom | The renderer clipped the soft layer at its bounds; reads as broken | Pad bounds by blur radius × max scale; build sources at ~1.5× display size; check a 100% crop at the zoom peak |
 
 ## AI video tells (generated clips)
 

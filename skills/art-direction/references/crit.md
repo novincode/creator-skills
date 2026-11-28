@@ -10,9 +10,19 @@ A studio crit is fast, specific and ranked. It looks at the whole piece at once,
   - the midpoint of the biggest move
   - one typical rest frame per scene
   - the last frame
+- Add **one full-resolution frame at the peak of every zoom** (camera or layer scale), cropped at 100% around the soft shapes: glows, flames, blurs, smoke. A small contact sheet hides edge problems.
 - Listen once with picture if sound exists.
 - **One crit, one fix pass.** A second crit only if a floor rule still fails or the user asks.
 - If the host can't render, crit the spec instead and list what a render must confirm.
+
+## Contact sheets can lie
+
+A sheet is a tool, and it has its own bugs [C, seen in a 2026-11 test production]:
+
+- **Flatten cut-outs onto mid-grey** before tiling. Transparent images tiled on black make dark subjects vanish; on white, light ones do.
+- **Size the grid to the image count.** Some tiling tools silently drop cells when the grid is bigger than the number of images. Count the tiles in the result.
+- **Build the sheet one image at a time** (place each frame explicitly) rather than trusting one batch command over a folder, then check every expected frame is there.
+- **Soft layers can clip mid-zoom.** Some renderers cut a blurred or glowing layer at its bounds while it or the camera scales, leaving straight edges on a flame or a glow. Pad each soft layer's bounds by its blur radius × its maximum scale, and build sources at about 1.5× the size they're shown at. Then check the 100% crop above.
 
 ## Order of review (biggest first)
 

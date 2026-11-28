@@ -64,5 +64,6 @@ The trend in 2025–26 moved toward cleaner sentence-case and editorial captions
 - **Caption text equals the spoken words.** Edit fillers out only if the profile allows, and never change meaning.
 - **Spell numbers the way they're said** ("2.3 million", not "2,300,000"), unless the number is the visual hero.
 - **One emoji maximum per caption,** and only if it carries meaning (taste dials can override).
-- **Keep the position fixed.** Move captions only on a cut, to dodge a face or a key graphic.
+- **One band, clean hand-offs.** Keep the position fixed in a single caption band. Move captions only on a cut, to dodge a face or a key graphic. Captions that jump around the frame read worse than one steady band [C, seen in a 2026-11 test production].
+- **No overlaps, checked by numbers.** Each caption's out time is at or before the next one's in time. Check every boundary from the timeline data; a one-frame overlap shows two captions stacked and is easy to miss on a contact sheet.
 - **Animation rules** live in `motion-design` (kinetic type).

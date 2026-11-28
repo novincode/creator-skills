@@ -34,3 +34,12 @@ Checks:
 - [ ] Avoids the stock "inspirational corporate" recipe; texture, BPM, key, 3–5 instruments, sections, button ending, instrumental
 - [ ] Notes current licensing to check
 Baseline failure we expect: "upbeat, inspiring, corporate, ukulele, positive vibes".
+
+### sound-design-06 · Score a short
+Prompt: "Compose music for my 20-second voiceover about wishes. I only have ElevenLabs sound effects, no music library."
+Checks:
+- [ ] One musical idea developed (a chord built and changed), not a medley of moods
+- [ ] Harmony chosen per sentence's feeling; notes enter on stressed words; final silence planned
+- [ ] Builds notes from steady generated tones (pure tones preferred), measures pitch before use, keeps shifts within natural limits
+- [ ] Pulls SFX beds down where the music carries the feeling; level-matches takes; says what it couldn't hear
+Baseline failure we expect: "generate an emotional piano track" or one SFX prompt asking for "a beautiful melody".

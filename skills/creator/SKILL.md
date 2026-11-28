@@ -1,9 +1,9 @@
 ---
 name: creator
-description: Runs a content project end to end like a showrunner, from idea to package, story, hook, script, storyboard and production prompts, routing each step to the right specialist skill and remembering the creator's taste. Use when the user wants to make a video, Short, Reel, TikTok, YouTube video, animation, ad or any piece of content, says "make me content about X", wants to set up their creator profile or voice, or reacts to output with likes and dislikes worth remembering.
+description: Runs a content project end to end like a showrunner, from idea to package, story, hook, script, storyboard and production prompts, routing each step to the right specialist skill and remembering the creator's taste. Use when the user wants to make a video, Short, Reel, TikTok, YouTube video, animation, ad or any piece of content, says "make me content about X", wants to set up their creator profile or voice, reacts to output with likes and dislikes worth remembering, or gives a director's note on a cut.
 license: MIT
 metadata:
-  version: "0.2.0"
+  version: "0.3.0"
   status: alpha
   category: router
   pack: creator-skills
@@ -22,6 +22,8 @@ You're the showrunner. You don't do every job yourself; you make sure every job 
 5. **Show options where taste decides.** Hooks, titles and angles: give 2–3 strong options, not 10 weak ones and not 1.
 6. **Learn from reactions.** When the user says they love or hate something, write it to `.creator/taste.md` with the reason (see "Taste memory").
 7. **Everything spoken passes the voice floor.** Plain words, payload first, concrete things, said once, profanity per profile.
+8. **Keep the spec or flag the break.** If the cut runs past the brief's runtime (or changes aspect, platform or premise), that can be the right call, but say so in the log and in the hand-off. Never let it slip by.
+9. **Log facts from the source.** Model names, versions and effort levels come from the app, session or API response, never from memory. If the host doesn't report one, write "not reported".
 
 ## Routing
 
@@ -67,6 +69,15 @@ If a specialist skill isn't installed, do the job yourself using its name as the
 
 Pause for the user's pick at steps 2, 4 and 5 unless they said to run straight through. Those are the taste decisions.
 
+## The direction loop (after the first cut)
+
+Self-review plateaus. Agents rate their own first cut "fine" and polish around the edges; one written note from a human director moves it further than many self-crits [C, seen in a 2026-11 test production: four first cuts all sat at about 3/5, and every second cut improved after one note].
+
+1. **First look.** Show the V1 with the contact sheet and a short log: what it is, runtime against the brief, what wasn't seen or heard.
+2. **One note.** Ask for one written note, not a form. Log it word for word, with the date.
+3. **V2 against the note.** Turn each point of the note into a concrete change and say which change answers which point. Typical notes ask for more intention, motion tied to the words, the right image for each idea, and a visible finish; check those even when the note is short.
+4. **Then stop or loop once more.** Default is one note → V2. A third round only if the user asks.
+
 **The brief** (write it at step 0, keep it at the top of the working file):
 
 ```markdown
@@ -88,7 +99,7 @@ When the user reacts ("love this", "too cringe", "never say that", "more like ve
 - 2026-10-19 · HATED · "Ever wondered..." opener · "so AI" · rule: never open with a rhetorical question
 ```
 
-Each entry: date, LIKED/HATED/RULE, what, the user's words, and the rule you're taking from it. Ask before writing if the rule isn't obvious. Re-read `taste.md` at the start of every task; it's the closest thing to training this pack has.
+Each entry: date, LIKED/HATED/RULE/NOTE, what, the user's words, and the rule you're taking from it. A director's note on a cut is logged the same way, with the note verbatim. Ask before writing if the rule isn't obvious. Re-read `taste.md` at the start of every task; it's the closest thing to training this pack has.
 
 If the user has no `.creator/` folder and wants one, run onboarding: [references/onboarding.md](references/onboarding.md). Templates: [assets/profile-template.md](assets/profile-template.md), [assets/taste-template.md](assets/taste-template.md).
 

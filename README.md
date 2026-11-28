@@ -7,7 +7,7 @@
 
 [![Agent Skills](https://img.shields.io/badge/format-Agent%20Skills-black)](https://agentskills.io)
 [![Skills](https://img.shields.io/badge/skills-20-blue)](#the-team)
-[![Version](https://img.shields.io/badge/version-0.2.0-orange)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.3.0-orange)](CHANGELOG.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-codeideal-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/codeideal)
 
@@ -56,13 +56,13 @@ And it learns **your** taste. Your voice, swearing level, energy and hates live 
 | [`color-design`](skills/color-design) | Value, chroma budget, OKLCH palettes, color scripts, grading. Ships `palette_check.py` | beta |
 | [`typography`](skills/typography) | Fonts by voice (open-license), scales, captions, safe zones | beta |
 | [`illustration`](skills/illustration) | Gesture, construction, eyes that act, rig-ready characters, not-AI review | beta |
-| [`sound-design`](skills/sound-design) | Spotting, layered SFX, cliché swaps, mix, AI SFX and music prompts | beta |
+| [`sound-design`](skills/sound-design) | Spotting, layered SFX, cliché swaps, mix, AI SFX and music prompts, film scoring from harmony | beta |
 | **Consistency, research, meta** | | |
 | [`series-bible`](skills/series-bible) | One source of truth for a series: format, look, sound, voice IDs | alpha |
 | [`content-research`](skills/content-research) | Video teardowns, outlier scores, creator studies, patterns | alpha |
 | [`prompt-engineering`](skills/prompt-engineering) | Prompts for other AIs, with the failure modes that wreck them | alpha |
 
-**Status** means: `alpha` works but knowledge is thin or untested, `beta` has graded references and eval cases, `stable` has beaten a no-skill baseline in blind tests. Nothing is stable yet. That's the honest state of v0.2.
+**Status** means: `alpha` works but knowledge is thin or untested, `beta` has graded references and eval cases, `stable` has beaten a no-skill baseline in blind tests. Nothing is stable yet. That's the honest state of v0.3.
 
 ## Install
 

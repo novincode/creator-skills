@@ -3,7 +3,7 @@ name: illustration
 description: Draws and directs illustration and characters like a senior illustrator, so results don't look AI-made or low effort. Covers gesture, construction, shape language, line weight, faces and eyes that act, bodies with weight, hands, character design that rigs and animates well, in SVG code, 2D tools, Blender or image prompts. Use when the user wants a character, mascot, illustration, icon set, scene drawing, a style for drawn assets, a character sheet or turnaround, or says drawings look stiff, dead-eyed, generic, flat, sloppy, corporate or AI-generated.
 license: MIT
 metadata:
-  version: "0.2.0"
+  version: "0.3.0"
   status: beta
   category: production
   pack: creator-skills
@@ -40,6 +40,7 @@ Default `auto`: this file, plus `references/faces-figures.md` for any character 
 5. **Line and render.** Line weight rules, 2–3 value bands for shading, one light direction.
 6. **Sheet.** For characters: turnaround (front, 3/4, side, back), an expression sheet (6–8 expressions), a mouth chart if it talks, and color callouts with hex values.
 7. **Review** the sheet against `references/not-ai.md` in one pass.
+8. **Pose sets: check each pose against its prompt list before rigging.** Generated or batch-drawn pose sets drift. Go pose by pose. Check scale against one reference pose. Check the emotion reads as named (a "waking up" pose can read as crying). Check left/right facing matches the list (pairs come out mirrored). Fix or regenerate the misses now; a rig built on a drifted pose carries the error into every shot.
 
 ## Executing in different media
 

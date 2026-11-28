@@ -20,6 +20,7 @@ Use this for a one-pass review of a drawing or a sheet. All [C] (practitioner co
 | Inconsistent light direction across elements | Collage of sources | One light, checked on every element |
 | Over-rendered background competing with the subject | No staging | Lower the background's contrast and detail; atmospheric perspective |
 | Generic "cute" (big eyes on everything) | Baby schema as a default | Proportions chosen for the character's role |
+| Off-model drift across a pose set (scale jumps, wrong emotion, mirrored pairs) | Generated in batches without a check; seen in a 40-pose batch in a 2026-11 test production | Review pose by pose against the prompt list and one reference pose before rigging |
 
 ## The 60-second sheet review
 

@@ -6,7 +6,7 @@
 
 | Family | Type | Known as of mid-2026 (unverified) | Typical strengths [C] | Card verified |
 |---|---|---|---|---|
-| OpenAI GPT Image | image | `gpt-image-*` series via API and ChatGPT | Instruction following, text rendering, edits | never |
+| OpenAI GPT Image | image | `gpt-image-*` series via API and ChatGPT | Instruction following, text rendering, edits. Seen 2026-11: outputs about 1250–1920 px on the long side when 2048 was asked; read the real size | never |
 | Google Gemini image ("Nano Banana") | image | Gemini Flash Image / Pro Image models | Edits, character consistency across edits, text | never |
 | Google Imagen | image | Imagen 4 generation | Photoreal, prompt adherence | never |
 | Midjourney | image | V7 era; style and object references, `--ar`, `--stylize`, `--sref` | Aesthetics, art direction, style refs | never |

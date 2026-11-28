@@ -3,7 +3,7 @@ name: visual-prompting
 description: Writes prompts for AI image and video generators that produce specific, consistent, non-generic visuals, and runs an iteration loop that doesn't get stuck. Use when the user wants prompts for Midjourney, GPT Image, Gemini or Nano Banana, Imagen, Flux, Ideogram, Veo, Sora, Kling, Runway, Seedance or any image or video model, needs thumbnails, keyframes, B-roll or character sheets generated, or says generations look like AI slop, are inconsistent, or keep failing.
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.2.0"
   status: alpha
   category: production
   pack: creator-skills
@@ -24,7 +24,8 @@ Input: a storyboard row (from `storyboarding`) and the bible's style block. Outp
 5. **Lock consistency on purpose.** Same style block, same references, same model for a whole project. Character sheets before scenes.
 6. **Image first, then motion.** For video, generate and approve the keyframe as an image, then animate with image-to-video. Text-to-video per shot makes characters drift.
 7. **Iterate one block at a time, max three rounds** (loop below). Then change strategy, not wording.
-8. **Check every frame for tells:** garbled text, extra fingers, melted objects, plastic skin, impossible light.
+8. **Never upscale to fill.** Generated images often arrive smaller than the size you asked for. Read the real pixel size of every output and plan the frame around it. Use plates at or below native size. Put them where softness is natural (blurred depth, dark falloff), or composite several native-size layers. An enlarged plate reads soft and cheap next to sharp type.
+9. **Check every frame for tells:** garbled text, extra fingers, melted objects, plastic skin, impossible light.
 
 ## Prompt anatomy
 

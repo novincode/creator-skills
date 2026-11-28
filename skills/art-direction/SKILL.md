@@ -55,7 +55,7 @@ Taste is three layers. Keep them separate, because users' complaints land on dif
 5. **Spend boldness in one place.** One signature move, one daring color or one strange crop, and everything else serves it. Before you ship, remove one accessory.
 6. **The frozen frame test.** Any paused frame is a good composition: clear focal point, deliberate negative space, nothing tangent to the edges.
 7. **Every craft gets a brief from the same look sheet.** Color, type, motion, illustration and sound must read as one world.
-8. **Never claim what you didn't see.** If you can render, review the contact sheet. If you can't, say so and list what the render must prove.
+8. **Never claim what you didn't see.** If you can render, review the contact sheet plus a 100% crop at the peak of every zoom. If you can't, say so and list what the render must prove.
 
 ## Procedure
 

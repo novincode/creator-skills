@@ -3,7 +3,7 @@ name: typography
 description: Chooses and sets type like a senior typographer for video, motion, thumbnails, captions, titles and brands. Picks fonts by voice from open-license families instead of the overused defaults, pairs them, builds type scales, sets tracking and leading, and designs readable captions and lower thirds inside platform safe zones. Use when the user asks what font to use, wants captions, subtitles, title cards, lower thirds, thumbnail text or a type system, or says text looks generic, cheap, cramped, hard to read, AI-made or like every other channel.
 license: MIT
 metadata:
-  version: "0.2.0"
+  version: "0.2.1"
   status: beta
   category: production
   pack: creator-skills
@@ -40,7 +40,7 @@ Default `auto`: this file, plus `references/fonts.md` when choosing faces and `r
 5. **Set:** tracking, leading, case, alignment, line breaks. Use tabular figures for numbers that change.
 6. **Captions and lower thirds:** size, position, stroke or box, highlight rule, safe zones (`references/captions.md`).
 7. **Hand off to motion:** the type spec goes to `motion-design` for kinetic treatment.
-8. **Check** a rendered frame at phone size and at the worst background moment, in the same batch as the other review frames.
+8. **Check** a rendered frame at phone size and at the worst background moment, in the same batch as the other review frames. Check caption hand-offs numerically, not by eye: list every caption's in and out time and confirm no two overlap, not even by one frame.
 
 ## Output shape: type spec
 

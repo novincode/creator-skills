@@ -3,7 +3,7 @@ name: motion-design
 description: Directs and builds motion like a senior motion designer, covering timing, spacing, easing, springs, the 12 principles, kinetic typography, animated captions, transitions, impacts, explosions and action beats, and turns them into frame-exact specs for any tool (After Effects, Blender, Remotion, CSS, Lottie, AtomCut, AI video). Use when the user wants animation, motion graphics, kinetic type, a transition, an impact or hit, easing or spring values, a motion language for a channel, or says motion feels janky, floaty, cheap, templated, robotic or AI-made.
 license: MIT
 metadata:
-  version: "0.2.0"
+  version: "0.2.1"
   status: beta
   category: production
   pack: creator-skills
@@ -43,7 +43,7 @@ Default depth is `auto`: this file plus only the references the task touches. `l
 5. **Spacing pass.** Set curves by role. Check the speed graph: a sharp early peak with a long tail is a confident arrival; a symmetric hill is generic.
 6. **Overlap and secondary pass.** Offset children 2–4 frames, settle shadows and tags after their parent, add one secondary action per hero at most.
 7. **Sync pass.** Snap hits to transients, text to syllables, cuts to beats. Hand the moment list to `sound-design` so sound and motion are spotted together.
-8. **Contact-sheet crit.** One batch of frames at the HERO moments plus the midpoints of the biggest moves. Judge against the floor and `references/cheap-tells.md`. One fix pass.
+8. **Contact-sheet crit.** One batch of frames at the HERO moments plus the midpoints of the biggest moves. Add one full-resolution frame at the peak of every zoom, cropped at 100% around glows and blurs: soft layers can clip at their bounds while scaling. Judge against the floor and `references/cheap-tells.md`. One fix pass.
 9. **Deliver** the spec, and the build if the host can animate.
 
 ## Starting values [C, tune by eye]

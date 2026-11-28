@@ -3,7 +3,7 @@ name: voice-direction
 description: Directs voiceover like a voice director, casting the voice, marking up the script for performance, and writing prompts and settings for TTS models like ElevenLabs. Use when the user wants a voiceover, narration audio, TTS, an AI voice, ElevenLabs prompts, audio tags, voice casting or design, expressive delivery, pronunciation fixes, or says the AI voice sounds flat, robotic, overacted or inconsistent.
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.2.0"
   status: beta
   category: production
   pack: creator-skills
@@ -22,7 +22,8 @@ Voice decides whether a script feels human. A great script read flat sounds like
 5. **Generate in chunks** (a scene or paragraph), not the whole script and not word by word. Chunks keep tone consistent and make retakes cheap.
 6. **One variable per retake.** Change the tag, *or* the punctuation, *or* the setting, *or* the voice. Never all at once.
 7. **Three-strike rule.** If a line fails three retakes, stop. Rewrite the line, split it, or change approach. Looping on the same prompt burns credits and patience.
-8. **Check freshness.** Before using model-specific features, check the `verified:` date on the model card. Older than 60 days: re-read the official docs first.
+8. **Level-match, then judge, and say what you heard.** Normalize every take to the same loudness before anyone compares; louder always sounds better. If you can't play audio yourself, don't pick a take from its description. Measure what you can (loudness, peaks, pauses) and say plainly that you didn't hear it. Then hand the human 2–3 level-matched takes to choose from.
+9. **Check freshness.** Before using model-specific features, check the `verified:` date on the model card. Older than 60 days: re-read the official docs first.
 
 ## Procedure
 
@@ -31,7 +32,7 @@ Voice decides whether a script feels human. A great script read flat sounds like
 3. **Audition** with the protocol in [references/audition-protocol.md](references/audition-protocol.md): 3 voices × 2 settings on the same 20-second excerpt, labeled blind, user ranks.
 4. **Mark up the script** for the chosen model ([references/tts-markup.md](references/tts-markup.md)): normalization, pacing punctuation, audio tags where delivery matters.
 5. **Produce the VO pack** (below): chunked text, settings, and notes per chunk.
-6. **Review takes** against the direction notes. Retake with one change at a time, three strikes max per line.
+6. **Review takes** against the direction notes, level-matched (floor 8). Retake with one change at a time, three strikes max per line.
 7. **Lock it.** Write voice ID, model, settings, tag vocabulary and pronunciation fixes into `.creator/bible.md` under `audio.voiceover` so every future episode sounds the same.
 
 ## Casting brief

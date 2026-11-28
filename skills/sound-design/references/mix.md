@@ -45,6 +45,19 @@ Mixing louder than the target doesn't make it louder for the viewer. The platfor
   - Layer a 100–250 Hz knock on top of the sub.
 - Check the mix in mono and on a phone at normal volume. Most short-form is heard this way, often with no sound at all, so the picture must still work muted.
 
+## Measuring when you can't listen
+
+An agent that can't hear the mix still has a meter. Measure, report, and say what wasn't heard [C, seen in a 2026-11 test production where three of four agent runs could not play their own audio].
+
+| Check | How (ffmpeg) | Pass |
+|---|---|---|
+| Integrated loudness, true peak | `ffmpeg -i mix.wav -af ebur128=peak=true -f null -` | at target (table above) |
+| Silence gaps | `-af silencedetect=noise=-50dB:d=0.3` | gaps only where the silence plan put them |
+| Per-file level before comparing | `-af loudnorm=I=-16:TP=-1.5` on each candidate | every candidate at the same LUFS |
+| Pitch of tonal sounds | a pitch tracker (`film-scoring.md`) | steady through the hold, on the target note |
+
+**Level-match every audition.** Raw generated takes in one test spanned about 20 dB (−17 to −36 LUFS). The loudest take wins any comparison that isn't level-matched.
+
 ## Delivery checklist
 
 - [ ] VO intelligible on a phone speaker, in mono.
@@ -54,3 +67,4 @@ Mixing louder than the target doesn't make it louder for the viewer. The platfor
 - [ ] Ending is a button (a final hit plus natural decay) or a deliberate fade, never a random cutoff.
 - [ ] Stems saved if the host supports them (VO, music, SFX, ambience).
 - [ ] Licenses and generation terms recorded.
+- [ ] Anything not heard by a human or an agent is listed as "not heard" in the hand-off.

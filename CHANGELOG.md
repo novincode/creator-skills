@@ -4,6 +4,25 @@ All notable changes to this pack. Format: [Keep a Changelog](https://keepachange
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-11-28
+
+Lessons from a test production where two agents each used two skill packs to animate the same 6-line script (four films). Each lesson went to the skill that owns it.
+
+### Added
+- `sound-design/references/film-scoring.md`: harmony by feeling, notes tied to objects on screen, silence as a note, depth as pitch, how samplers and pitch-shift limits work, building notes from generated tones, with "Candles" as a worked example.
+- `sound-design`: floor rules "Can't hear it? Measure it and say so" and "Level-match before any comparison"; `mix.md` gains ffmpeg checks for loudness, peaks, silence and level-matching.
+- `creator`: the direction loop (first look → one written note, logged verbatim → V2), "keep the spec or flag the break", and "log model and effort from the app, never from memory".
+- `art-direction/references/crit.md`: "Contact sheets can lie" (flatten cut-outs onto mid-grey, size the grid to the image count, build one image at a time) and a 100% crop at the peak of every zoom.
+- `motion-design/references/cheap-tells.md` #23: soft layers clipped at their bounds mid-zoom, with the padding fix.
+- `illustration`: pose-set check against the prompt list before rigging (scale drift, wrong emotion, mirrored pairs).
+- `visual-prompting`: "never upscale to fill" floor rule; GPT Image card notes outputs arriving below the asked size.
+- `evals/sound-design.md`: case 06, scoring a short from generated tones.
+
+### Changed
+- `sound-design`: one musical idea, not a medley; pull SFX beds when the music carries the feeling; measure the pitch of generated tones before using them as notes. Description now covers composing scores.
+- `voice-direction`: level-match every take before auditions; an agent that can't hear says so and hands over 2–3 matched takes. Audition protocol gains a level-match step.
+- `typography/references/captions.md`: one caption band with clean hand-offs, overlaps checked numerically at every boundary.
+
 ## [0.2.0] - 2026-11-27
 
 ### Added
