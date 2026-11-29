@@ -3,7 +3,7 @@ name: art-direction
 description: The creative director for anything visual. Turns a story or a vague wish into a named look (concept, elements, style school, taste dials, palette, type, motion, texture, sound), speaks the pro vocabulary for people who lack the terms, and runs a one-pass crit on rendered frames. Use when the user wants a video, animation, motion piece, ad, explainer, thumbnail, scene or brand to look good, asks "what style should this be", "make it look professional, premium, less AI, less generic", wants style options or a moodboard in words, or doesn't know how to describe what they want.
 license: MIT
 metadata:
-  version: "0.2.0"
+  version: "0.2.1"
   status: beta
   category: production
   pack: creator-skills

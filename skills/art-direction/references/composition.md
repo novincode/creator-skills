@@ -37,9 +37,9 @@ The eye goes to the strongest contrast. In order of strength [C, Gurney; Arnheim
 
 Platform interfaces cover parts of the frame, and the overlays change over time [C; no single official spec, check each platform's current safe-zone template]:
 
-- **Top:** about 120–220 px is taken by status and header. Keep key content below it.
-- **Bottom:** about 320–450 px is taken by captions, username and buttons.
-- **Right:** about 120 px is taken by the action rail (likes, comments, shares).
+- **Top:** reserve roughly 120–220 px for the status area and header.
+- **Bottom:** leave about 320–450 px for captions and account controls.
+- **Right:** allow about 120 px for the action rail.
 - **Practical safe box:** about 900 × 1300 px, centered slightly above the middle.
 - **Faces** sit in the upper-middle third. **Captions** sit in the band around y ≈ 1100–1450.
 - Compose in vertical stacks: top idea, middle subject, lower caption.

@@ -1,176 +1,70 @@
-<div align="center">
+<p align="center">
+  <img src="assets/creator-skills-studio.webp" alt="Creator Skills on a red wool editing board with pinned paper cue cards and thread" width="1000">
+</p>
 
 # Creator Skills
 
-**A creative team for your AI: storyteller, hook writer, scriptwriter, art director, motion designer, colorist, typographer, illustrator, sound designer and researcher.**
-**Built to make content that sounds like a person wrote it.**
+Creator Skills gives Claude Code, Codex, and other compatible AI assistants practical ways to work on video. Ask for a sharper hook, a script you can read aloud, a shot list, or a more specific note on color and motion. There are 20 skills. You can start with the one job in front of you.
 
-[![Agent Skills](https://img.shields.io/badge/format-Agent%20Skills-black)](https://agentskills.io)
-[![Skills](https://img.shields.io/badge/skills-20-blue)](#the-team)
-[![Version](https://img.shields.io/badge/version-0.3.0-orange)](CHANGELOG.md)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-codeideal-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/codeideal)
+[Get started](#get-started) · [Browse the skills](#find-the-right-skill) · [Try the same prompt](#try-the-same-prompt) · [Get involved](#get-involved)
 
-</div>
+**Current pack** [v0.3.0](CHANGELOG.md) · **License** [MIT](LICENSE)
 
----
+## Get started
 
-Most AI scripts are easy to spot. They open with "Ever wondered...", say everything twice, use words nobody says out loud, end with a moral, and won't swear even when a real person obviously would.
+A skill is an instruction file that tells your assistant how to approach a particular job. You can [read one here](skills/hook-craft/SKILL.md) before you install anything.
 
-This pack fixes that. It gives Claude, Codex, Cursor, Gemini or any agent that reads [Agent Skills](https://agentskills.io/specification) a set of specialists who know the craft:
+**Using Claude Code?** Run these in Claude Code to add the marketplace and install the pack.
 
-- **Story** that turns, beat by beat, instead of a list of facts
-- **Hooks** that open a question a stranger needs answered
-- **Scripts** written for the ear, timed to the second
-- **Storyboards** where every shot has a reason to exist
-- **Voice direction** for ElevenLabs and other TTS, including Eleven v4 audio tags
-- **Art direction** that picks a concept and a named style school, beats the obvious idea, and speaks the pro vocabulary for you
-- **Motion** like a senior motion designer: spacing, asymmetric easing, springs, impacts, transitions, kinetic type, with a frame calculator
-- **Color** like a color theorist: value first, a chroma budget, OKLCH, with a palette checker for contrast and value
-- **Type, illustration and sound** that don't look or sound like a template: open-license font picks, characters with acting eyes, SFX spotted to the story, and AI SFX and music prompts
-- **A depth dial** so each task loads only the knowledge it needs (`lean`, `auto`, `standard`, `deep`)
-- **Consistency** across episodes through a series bible
-- **Research** that breaks down why viral videos work, with evidence graded honestly
-
-And it learns **your** taste. Your voice, swearing level, energy and hates live in a `.creator/` folder in your project, and every reaction you give gets written down as a rule.
-
-## The team
-
-| Skill | Role | Status |
-|---|---|---|
-| [`creator`](skills/creator) | **Showrunner.** Runs the whole pipeline, routes to specialists, remembers your taste | alpha |
-| **Writing** | | |
-| [`human-writing`](skills/human-writing) | Kills AI tells. Plain words, real rhythm, a profanity dial. Ships a slop checker. | beta |
-| [`story-craft`](skills/story-craft) | Story structure for Shorts, YouTube, film, animation, ads, docs | beta |
-| [`hook-craft`](skills/hook-craft) | First seconds and re-hooks. 14 archetypes and the psychology behind them | beta |
-| [`script-writing`](skills/script-writing) | Spoken scripts in a production format every other skill can read | beta |
-| [`comedy-writing`](skills/comedy-writing) | Jokes built from mechanics (misdirection, specificity, timing), not puns | alpha |
-| [`creative-ideation`](skills/creative-ideation) | Gets past the first obvious ideas everyone has | alpha |
-| [`packaging`](skills/packaging) | Titles, thumbnails, first frames, the promise, descriptions and SEO | alpha |
-| **Production** | | |
-| [`storyboarding`](skills/storyboarding) | Shot lists with intent. Bans stock-footage clichés | alpha |
-| [`voice-direction`](skills/voice-direction) | Casting, TTS markup, ElevenLabs v4 tags, blind auditions | beta |
-| [`visual-prompting`](skills/visual-prompting) | Image and video prompts, consistency, an iteration loop that doesn't get stuck | alpha |
-| [`art-direction`](skills/art-direction) | **Creative director.** Concept, style school, taste dials, look sheet, composition, finish, one-pass crit | beta |
-| [`motion-design`](skills/motion-design) | Spacing, easing, springs, 12 principles, transitions, impacts, kinetic type. Ships `motion_calc.py` | beta |
-| [`color-design`](skills/color-design) | Value, chroma budget, OKLCH palettes, color scripts, grading. Ships `palette_check.py` | beta |
-| [`typography`](skills/typography) | Fonts by voice (open-license), scales, captions, safe zones | beta |
-| [`illustration`](skills/illustration) | Gesture, construction, eyes that act, rig-ready characters, not-AI review | beta |
-| [`sound-design`](skills/sound-design) | Spotting, layered SFX, cliché swaps, mix, AI SFX and music prompts, film scoring from harmony | beta |
-| **Consistency, research, meta** | | |
-| [`series-bible`](skills/series-bible) | One source of truth for a series: format, look, sound, voice IDs | alpha |
-| [`content-research`](skills/content-research) | Video teardowns, outlier scores, creator studies, patterns | alpha |
-| [`prompt-engineering`](skills/prompt-engineering) | Prompts for other AIs, with the failure modes that wreck them | alpha |
-
-**Status** means: `alpha` works but knowledge is thin or untested, `beta` has graded references and eval cases, `stable` has beaten a no-skill baseline in blind tests. Nothing is stable yet. That's the honest state of v0.3.
-
-## Install
-
-**Claude Code** (plugin marketplace):
-```bash
+```text
 /plugin marketplace add novincode/creator-skills
 /plugin install creator@creator-skills
 ```
 
-**Any agent** ([skills CLI](https://github.com/vercel-labs/skills), works with Claude Code, Codex, Cursor, Gemini CLI, Copilot and more):
-```bash
-npx skills add novincode/creator-skills
-```
-Add `-g` for all projects, `-a claude-code` to pick an agent, `--skill hook-craft` for one skill.
+**Using Codex or another supported assistant?** Open a terminal in your project. This installs just the hook skill.
 
-**Manual:** copy any folder from `skills/` into your agent's skills folder (for Claude Code: `~/.claude/skills/` or `.claude/skills/`).
-
-More options and troubleshooting: [docs/install.md](docs/install.md).
-
-## Use it
-
-Just ask. The skills trigger on what you say:
-
-```
-Make me a 45-second Short about the 1919 Boston molasses flood.
-Give me 10 hooks for this video. None of that "ever wondered" crap.
-This script sounds like AI. Fix it. I swear a lot, keep that.
-Storyboard this script for 9:16.
-Mark this up for ElevenLabs v4 and give me three casting options.
-Break down why this video got 10x the channel's normal views: <url>
-Set up my creator profile.
-Give me three style directions for a 30-second explainer about compound interest.
-Make this animation feel less floaty and less AI.
-Spot the SFX for this cut. No whoosh on every transition.
-Check this palette: #1B1A17 bg, #FF5A1F accent, #F2EEE7 text.
-Design the mascot for my channel, with a turnaround and expression sheet.
-Go deep on color for this one.
+```sh
+npx skills add novincode/creator-skills --skill hook-craft
 ```
 
-### Tools that ship with the skills
+For manual setup, a full-pack install, or updating an existing copy, see the [installation guide](docs/install.md). Then ask your assistant to use the skill by name and show it the actual video premise, draft, or frame you’re working on.
 
-```bash
-python3 skills/color-design/scripts/palette_check.py "#1B1A17:bg" "#FF5A1F:accent" "#F2EEE7:text"
-python3 skills/motion-design/scripts/motion_calc.py spring --stiffness 170 --damping 20 --fps 30
-python3 skills/motion-design/scripts/motion_calc.py bezier 0.16,1,0.3,1 --frames 12
-```
-The palette checker reports OKLCH, WCAG and APCA contrast, value groups, value collisions and the chroma budget. The motion calculator turns curves, springs, staggers and camera shake into per-frame numbers any tool can use.
+## Find the right skill
 
-### Teach it your taste
+| What you're making | Skills to open |
+| --- | --- |
+| A video from brief to production | [Creator](skills/creator/SKILL.md) routes a project to the specialists it needs. |
+| Ideas, titles, and openings | [Creative ideation](skills/creative-ideation/SKILL.md), [packaging](skills/packaging/SKILL.md), [hook craft](skills/hook-craft/SKILL.md) |
+| A story or a script that sounds right aloud | [Story craft](skills/story-craft/SKILL.md), [script writing](skills/script-writing/SKILL.md), [human writing](skills/human-writing/SKILL.md), [comedy writing](skills/comedy-writing/SKILL.md) |
+| A look and a plan for what to show | [Art direction](skills/art-direction/SKILL.md), [storyboarding](skills/storyboarding/SKILL.md), [visual prompting](skills/visual-prompting/SKILL.md), [illustration](skills/illustration/SKILL.md) |
+| A frame or transition that needs work | [Motion design](skills/motion-design/SKILL.md), [color design](skills/color-design/SKILL.md), [typography](skills/typography/SKILL.md) |
+| A voice, a mix, or a moment that needs sound | [Voice direction](skills/voice-direction/SKILL.md), [sound design](skills/sound-design/SKILL.md) |
+| A format you can repeat and improve | [Series bible](skills/series-bible/SKILL.md), [content research](skills/content-research/SKILL.md), [prompt engineering](skills/prompt-engineering/SKILL.md) |
 
-```
-Set up my creator profile.
-```
-Six questions, then a `.creator/` folder in your project:
+The [v0.3.0 notes](CHANGELOG.md#030---2026-11-28) cover the latest production updates, including level-matched voice auditions, motion checks at peak zoom, and sound-design guidance for scoring a short.
 
-| File | What |
-|---|---|
-| `.creator/profile.md` | Niche, audience, voice dials (profanity 0–3, energy, humor), red lines |
-| `.creator/taste.md` | Every "love this / hate this" you say, turned into a rule. Outranks the profile. |
-| `.creator/bible.md` | Your series bible: format, palette, fonts, motion, voice ID, music |
-| `.creator/kill-list.txt` | Your own banned words, read by the slop checker |
+## Try the same prompt
 
-Want to calibrate fast? Read [calibration/round-01-molasses.md](calibration/round-01-molasses.md): one true story written eight ways, from clean documentary to fully unhinged, plus two ElevenLabs markups. Tell the AI which ones you love and hate, and why.
+Start with **script-writing**. Paste this brief, then run it again with [BrainKit](https://github.com/novincode/brainkit) if you want to compare approaches. Use the same model and read both scripts aloud.
 
-### The slop checker
+> Write a 20-second video about a designer who keeps adjusting the first frame instead of sharing the work. Open on an action we can show. Give the story one turn. End on an image. Put spoken lines and screen direction on separate lines.
 
-```bash
-python3 skills/human-writing/scripts/slop_check.py script.md
-```
-Flags machine-writing tells: inflated words, "it's not X, it's Y", fake-suspense questions, monotone sentence length, rule-of-three habits, mic-drop endings. Standard library only. A clean score doesn't make writing good, it just removes the obvious marks.
+Mark one line that sounds like something you’d say. Circle one shot you could actually make. Send both notes back to the assistant. You can save preferences in a project’s `.creator/` folder by asking the **creator** skill to set up your profile.
 
-## How it's built
+### Take a draft one step further
 
-```
-skills/        shipped: 20 skills, each self-contained (SKILL.md + references + scripts + assets)
-.creator/      yours: profile, taste, bible (lives in your project, never in this repo)
-bank/          evidence: teardowns of real videos, creator studies, patterns   (dev only)
-calibration/   taste rounds                                                     (dev only)
-evals/         blind A/B tests vs. no-skill baseline                            (dev only)
-```
+- Give **hook-craft** a title and one sentence about where the video goes. Ask for openings that earn that promise.
+- Give **art-direction** one still or describe the setting. Ask for a look you can execute with the materials you have.
+- Give **sound-design** a cut with timecodes. Ask which moments need a cue and which can stay quiet.
 
-The ideas that hold it together:
+If you work in a terminal, the pack also ships a [palette checker](skills/color-design/scripts/palette_check.py), [motion timing calculator](skills/motion-design/scripts/motion_calc.py), and [prose checker](skills/human-writing/scripts/slop_check.py).
 
-- **Skills are verbs, references are nouns.** Each skill is one job a specialist does. Knowledge loads only when needed, so the pack stays light on context.
-- **Taste is data.** The pack has no fixed personality. It reads yours.
-- **Evidence earns its way in.** Every claim is graded: **[A]** measured research, **[B]** seen in ≥ 3 teardowns across ≥ 2 creators, **[C]** practitioner lore, **[D]** hypothesis. Lore isn't dressed up as science.
-- **Fresh model docs.** Voice, image and video model cards carry a `verified` date. Stale cards get refreshed from official docs before use.
-- **No copied scripts.** The bank stores analysis (beat maps, timestamps, mechanisms), never other creators' words.
+## Get involved
 
-Full design: [docs/architecture.md](docs/architecture.md) · Decisions: [docs/decisions.md](docs/decisions.md) · Roadmap: [ROADMAP.md](ROADMAP.md)
+- **Tell us what happened.** An [issue](https://github.com/novincode/creator-skills/issues/new/choose) is a public thread for a problem or an idea. Tell us which skill you tried, what you asked for, and what you got. You can also look through the [open issues](https://github.com/novincode/creator-skills/issues) and add your experience to one.
+- **Send a small edit.** A pull request is how you offer a change for review. A clearer example, a correction, or a careful test all count. See the [contribution guide](CONTRIBUTING.md) for your first pull request.
+- **Star the pack if you’d use it again.** Click **Star** at the top of this page. GitHub keeps it in your stars for the next project.
 
-## Contributing
+[Sponsor on GitHub](https://github.com/sponsors/novincode) · [Buy me a coffee](https://buymeacoffee.com/codeideal)
 
-The most useful contributions right now:
-1. **Teardowns** of outlier videos (schema in `content-research`). This is how [C] lore becomes [B] evidence.
-2. **Eval results**: run a skill against a baseline and record who won.
-3. **Model card refreshes** when ElevenLabs, image or video models change.
-
-See [CONTRIBUTING.md](CONTRIBUTING.md). AI agents working on this repo: start with [AGENTS.md](AGENTS.md).
-
-## Support
-
-If this saves you time or makes your content better:
-
-<a href="https://buymeacoffee.com/codeideal"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-codeideal-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee"></a>
-
-Or use the **Sponsor** button at the top of the repo.
-
-## License
-
-[MIT](LICENSE). Use it, fork it, ship it.
+Creator Skills was built by [novincode](https://github.com/novincode) with Claude. See the [roadmap](ROADMAP.md), [architecture](docs/architecture.md), and [MIT license](LICENSE).

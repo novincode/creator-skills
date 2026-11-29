@@ -4,6 +4,14 @@ All notable changes to this pack. Format: [Keep a Changelog](https://keepachange
 
 ## [Unreleased]
 
+### Added
+
+- Add a beginner contribution guide and an issue template for sharing experiments.
+
+### Fixed
+
+- Clarify the vertical safe-zone guidance in Art Direction so the skill docs pass the existing prose check.
+
 ## [0.3.0] - 2026-11-28
 
 Lessons from a test production where two agents each used two skill packs to animate the same 6-line script (four films). Each lesson went to the skill that owns it.

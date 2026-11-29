@@ -1,5 +1,13 @@
 # Contributing
 
+## Your first contribution
+
+You can help without writing code. [Open an issue](https://github.com/novincode/creator-skills/issues/new/choose) to share a broken step, a confusing line, or the result of a small experiment. You’ll need a free GitHub account to post it.
+
+If you have a text fix, open the file on GitHub and use the pencil icon. GitHub may ask you to make a **fork**, which is your own copy of the project. Make your edit, choose **Propose changes**, and open a **pull request** so a maintainer can review it. In the description, say what you changed and why. For a bigger idea, start with an issue so we can agree on the scope.
+
+The checks below apply to changes in the repository. A typo, broken-link report, or first experiment is a welcome place to start.
+
 Thanks for helping. This pack gets better through evidence, so the most valuable contributions are the ones that test or prove something.
 
 ## Best first contributions
